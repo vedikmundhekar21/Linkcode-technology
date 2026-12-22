@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.case {
+    width: 190px;
+    height: 150px;
+    padding: 20px;
+    font-size: 22px;
+    font-weight: bold;
+    background: white;
+}
+
+/* Case 1 */
+.case1 {
+    border: 4px solid transparent;
+    border-radius: 15px;
+    background:
+    linear-gradient(white, white) padding-box,
+    linear-gradient(135deg, blue, red, yellow, green) border-box;
+}
+
+/* Case 2 */
+.case2 {
+    border: 5px solid transparent;
+    border-radius: 25px;
+    background:
+    linear-gradient(white, white) padding-box,
+    linear-gradient(45deg, blue, red, yellow, green) border-box;
+}
+
+/* Case 3 */
+.case3 {
+    border: 5px solid transparent;
+    border-radius: 40px;
+    background:
+    linear-gradient(white, white) padding-box,
+    linear-gradient(135deg, blue, red, yellow, green) border-box;
+}
+
+/* Case 4 */
+.case4 {
+    border-top: 5px solid red;
+    border-left: 5px solid blue;
+    border-right: 5px solid yellow;
+    border-radius: 35px 35px 0 0;
+}
+
+/* Case 5 */
+.case5 {
+    border-top: 5px solid red;
+    border-left: 5px solid blue;
+    border-right: 5px solid yellow;
+    border-radius: 45px 45px 0 0;
+}
+
+/* Case 6 */
+.case6 {
+    border: 5px solid transparent;
+    border-radius: 50px 50px 15px 50px;
+    background:
+    linear-gradient(white, white) padding-box,
+    linear-gradient(135deg, blue, red, yellow, green) border-box;
+}
+
+/* Case 7 */
+.case7 {
+    border: 5px solid transparent;
+    border-radius: 50%;
+    background:
+    linear-gradient(white, white) padding-box,
+    linear-gradient(135deg, blue, red, yellow, green) border-box;
+}
+
+/* Case 8 */
+.case8 {
+    border: 5px solid transparent;
+    border-radius: 50px 50px 0 0;
+    border-bottom: 5px solid green;
+    background:
+    linear-gradient(white, white) padding-box,
+    linear-gradient(135deg, blue, red, yellow) border-box;
+}
+
+/* Case 9 */
+.case9 {
+    border: 12px solid transparent;
+    border-radius: 25px;
+    background:
+    linear-gradient(white, white) padding-box,
+    linear-gradient(135deg, blue, red, yellow, green) border-box;
+}
+
+/* Case 10 */
+.case10 {
+    border: 20px solid transparent;
+    border-radius: 45px;
+    background:
+    linear-gradient(white, white) padding-box,
+    linear-gradient(135deg, blue, red, yellow, green) border-box;
+}
