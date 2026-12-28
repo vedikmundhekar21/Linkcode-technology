@@ -1,0 +1,96 @@
+body {
+            margin: 0;
+            font-family: Arial;
+            background-color: black;
+            color: white;
+        }
+
+        .main {
+            height: 700px;
+            background-image: url("https://assets.nflxext.com/ffe/siteui/vlv3/8200f588-2e93-4c95-8eab-ebba17821657/web/IN-en-20250616-TRIFECTA-perspective_9cbc87b2-d9bb-4fa8-9f8f-a4fe8fc72545_large.jpg");
+            background-size: cover;
+            background-position: center;
+        }
+
+        .overlay {
+            height: 700px;
+            background-color: rgba(0,0,0,0.7);
+        }
+
+        .navbar {
+            padding: 25px 10%;
+        }
+
+        .logo {
+            color: #e50914;
+            font-size: 45px;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        .signin {
+            float: right;
+            background-color: #e50914;
+            color: white;
+            padding: 10px 25px;
+            border-radius: 5px;
+        }
+
+        .content {
+            text-align: center;
+            margin-top: 160px;
+        }
+
+        .content h1 {
+            font-size: 55px;
+            margin-bottom: 15px;
+        }
+
+        .content h2 {
+            font-size: 25px;
+            font-weight: normal;
+        }
+
+        .content p {
+            font-size: 20px;
+            margin-top: 30px;
+        }
+
+        input {
+            width: 350px;
+            height: 55px;
+            background-color: #222;
+            border: 1px solid gray;
+            border-radius: 5px;
+            padding-left: 15px;
+            color: white;
+            font-size: 18px;
+        }
+
+        button {
+            height: 58px;
+            background-color: #e50914;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            padding: 0 30px;
+            font-size: 22px;
+        }
+
+        .trending {
+            margin: 50px 10%;
+        }
+
+        .movie {
+            width: 180px;
+            height: 250px;
+            display: inline-block;
+            margin: 15px;
+            border-radius: 10px;
+        }
+
+        footer {
+            text-align: center;
+            color: gray;
+            padding: 40px;
+        }

@@ -1,0 +1,113 @@
+.head{
+    height: 400px;
+    width: 400px;
+    border-radius: 50%;
+    background-color: yellow;
+}
+ 
+.left-eye{
+    height: 96px;
+    width: 74px;
+    top: 122px;
+    left: 83px;
+    border-radius: 50%;
+    border: none;
+    background-color:white;
+    position: relative;
+   
+
+}
+
+
+
+.right-eye{
+    height: 96px;
+    width: 74px;
+    top: 27px;
+    left: 250px;
+    border-radius: 50%;
+    background-color:white;
+    position: relative;
+    animation: move6 2s infinite ease-in-out
+}
+@keyframes move6 {
+    0% , 100% { transform: scaley(0.2) }
+        50% {transform: scaley(1) }
+}
+
+.eyebrow-left{
+    height: 13px;
+    width: 74px;
+    top: -90px;
+    left: 250px;
+    border-radius: 50%;
+    background-color: black;
+    position: relative;
+    animation: move4 2s infinite
+    
+}
+@keyframes move4 {
+    0% , 100% { transform: translatey(4px) }
+        50% {transform: translatey(-40px) }
+}
+.eyebrow-right{
+    height: 13px;
+    width: 74px;
+    top: -104px;
+    left: 81px;
+    border-radius: 50%;
+    background-color: black;
+    position: relative;
+    animation: move5 2s infinite
+    
+}
+@keyframes move5 {
+    0% , 100% { transform: translatey(0px) }
+        50% {transform: translatey(-40px) }
+}
+.left-pupil{
+    height: 20px;
+    width: 20px;
+    top: -60px;
+    left: 85px;
+    border-radius: 50%;
+    background-color: rgb(34, 178, 255);
+    position: relative;
+    animation: move 2s infinite;
+} 
+    @keyframes move {
+        0% , 100% { transform: translateX(6px) }
+        50% {transform: translateX(50px) }
+    }
+
+.right-pupil{
+    height: 20px;
+    width: 20px;
+    top: -77px;
+    left: 255px;
+    border-radius: 50%;
+    background-color:  rgb(34, 178, 255);
+    position: relative;
+    animation: move2 2s infinite;
+
+}
+@keyframes move2 {
+    0% , 100% { transform: translateX(6px) }
+        50% {transform: translateX(48px)
+    }
+}
+.mouth{
+    height: 70px;
+    width: 60px;
+    top: -6px;
+    left: 178px;
+    border-radius: 50%;
+    background-color: rgb(128, 12, 64);
+    position: relative;
+    animation: move3 2s infinite ease-in-out
+}
+@keyframes move3 {
+    0% , 100% { transform: scaleY(1) }
+        50% {transform: scaleY(1.5)
+}
+}

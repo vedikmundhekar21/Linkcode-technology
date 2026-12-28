@@ -2,21 +2,21 @@
 #insta{
     height: 400px;
     width: 400px;   
-    background: linear-gradient(45deg, #FFDC80, #FCAF45, #FD1D1D, #C13584, #833AB4, #4169E1);
+    background: linear-gradient(20deg, #FFDC80, #FCAF45, #FD1D1D, #C13584, #833AB4, #4169E1);
     border: none;
     display: inline-block;
-    border-radius: 30px;
+    border-radius: 40px;
     
 }
 #circle{
     height: 300px;
     width: 300px;
-    margin-left: 42px;
-    margin-top: 42px;
-    background: linear-gradient(45deg, #FFDC80, #FCAF45, #FD1D1D, #C13584, #833AB4, #4169E1);
+    margin-left: 37px;
+    margin-top: 37px;
+    background: linear-gradient(20deg, #FFDC80, #FCAF45, #FD1D1D, #C13584, #833AB4, #4169E1);
     display: inline-block;
-    border-radius: 20px;
-    border: 10px white solid;
+    border-radius: 40px;
+    border: 15px white solid;
 
 }
 
@@ -25,11 +25,12 @@
     width: 25px;
     margin-left: 224px;
     margin-right: 70px;
-    margin-top: 39px;
+    margin-top: 34px;
     margin-bottom: 70px;
     display: inline-block;
     border-radius: 50%;
     border: 10px white solid;
+    background: white;
 }
 #dot{
     height: 175px;
@@ -38,8 +39,8 @@
     margin-right: 80px;
     margin-top: -106px;
     margin-bottom: 80px;
-    background: linear-gradient(45deg, #FFDC80, #FCAF45, #FD1D1D, #C13584, #833AB4, #4169E1);
+    background: linear-gradient(20deg, #FFDC80, #FCAF45, #FD1D1D, #C13584, #833AB4, #4169E1);
     display: inline-block;
     border-radius: 50%;
-    border: 10px white solid;
+    border: 15px white solid;
 }
