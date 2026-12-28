@@ -1,0 +1,309 @@
+
+body {
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIZyw5LbEyXnjme4fTW_8Pc1-gt7LPrS_WYaca11DcEg&s=10);
+    background-size: cover;
+    background-position: center;
+    
+}
+
+.solar-system{
+    height: 100vh;
+    width: 100%;
+    position: relative;
+
+
+}
+.sun{
+    height: 75px;
+    width: 75px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGzRKo980nx82aeZVdvbQ_g28QHJM0YlzVp5_6weGsNQ&s=10);
+    background-size: cover;
+    border-radius: 50%;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    
+    transform: translate(-50%,-50%);
+}
+.mercury-orbit{
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+    border: 1px solid white;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%,-50%);
+}
+.venus-orbit{
+    height: 180px;
+    width: 180px;
+    border-radius: 50%;
+    border: 1px solid white;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%,-50%);
+}
+.earth-orbit{
+    height: 250px;
+    width: 250px;
+    border-radius: 50%;
+    border: 1px solid white;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%,-50%);
+}
+.mars-orbit{
+    height: 320px;
+    width: 320px;
+    border-radius: 50%;
+    border: 1px solid white;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%,-50%);
+}
+.jupiter-orbit{
+    height: 400px;
+    width: 400px;
+    border-radius: 50%;
+    border: 1px solid white;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%,-50%);
+}
+.saturn-orbit{
+    height: 490px;
+    width: 490px;
+    border-radius: 50%;
+    border: 1px solid white;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%,-50%);
+}
+.uranus-orbit{
+    height: 580px;
+    width: 580px;
+    border-radius: 50%;
+    border: 1px solid white;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%,-50%);
+}
+.neptune-orbit{
+    height: 680px;
+    width: 680px;
+    border-radius: 50%;
+    border: 1px solid white;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%,-50%);
+}
+
+.mercury{
+    height: 10px;
+    width: 10px;
+    border-radius: 50%;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj5K4EThtZDZBXQf577appInRm753w_5EAVzJzYuYtSw&s=10);
+    background-size: cover;
+
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.mercury-orbit{
+    animation: rotate 4s infinite;
+}
+@keyframes rotate {
+    0% {
+        transform: translate(-50%,-50%) rotate(0deg);
+    }
+    100%{
+        transform: translate(-50%,-50%) rotate(360deg);
+    }
+}
+.venus{
+    height: 18px;
+    width: 18px;
+    border-radius: 50%;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj5K4EThtZDZBXQf577appInRm753w_5EAVzJzYuYtSw&s=10);
+    background-size: cover;
+
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.venus-orbit{
+    animation: rotate 7s infinite;
+}
+@keyframes rotate {
+    0% {
+        transform: translate(-50%,-50%) rotate(0deg);
+    }
+    100%{
+        transform: translate(-50%,-50%) rotate(360deg);
+    }
+}
+.earth{
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYFk_5osr8fq24e2whqWccG5cKsvmjYHEGLXvtp4kn_A&s=10);
+    background-size: cover;
+
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.earth-orbit{
+    animation: rotate 10s infinite;
+}
+@keyframes rotate {
+    0% {
+        transform: translate(-50%,-50%) rotate(0deg);
+    }
+    100%{
+        transform: translate(-50%,-50%) rotate(360deg);
+    }
+}
+.mars{
+    height: 15px;
+    width: 15px;
+    border-radius: 50%;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtOab2rvoXDmd1dug8LqIZbClwJLvW2_llOjkV-85b2g&s=10);
+    background-size: cover;
+
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.mars-orbit{
+    animation: rotate 15s infinite;
+}
+@keyframes rotate {
+    0% {
+        transform: translate(-50%,-50%) rotate(0deg);
+    }
+    100%{
+        transform: translate(-50%,-50%) rotate(360deg);
+    }
+}
+.jupiter{
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSx1abDlNMHpapzn-ovITrS6hWhpY6Sf0YKxZjMRFoCRA&s=10);
+    background-size: cover;
+
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.jupiter-orbit{
+    animation: rotate 22s infinite;
+}
+@keyframes rotate {
+    0% {
+        transform: translate(-50%,-50%) rotate(0deg);
+    }
+    100%{
+        transform: translate(-50%,-50%) rotate(360deg);
+    }
+}
+.saturn{
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCXy_mQ5pB6__B3X3ST3Tpe6o5Ckkv9qc1lbioWvJWog&s=10);
+    background-size: cover;
+
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.saturn-orbit{
+    animation: rotate 30s infinite;
+}
+@keyframes rotate {
+    0% {
+        transform: translate(-50%,-50%) rotate(0deg);
+    }
+    100%{
+        transform: translate(-50%,-50%) rotate(360deg);
+    }
+}
+.uranus{
+    height: 23px;
+    width: 23px;
+    border-radius: 50%;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQT_z1frBzfLjBAs_JqtVmehzQa3eKVyZPVY8MICzCmQ&s=10);
+    background-size: cover;
+
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.uranus-orbit{
+    animation: rotate 38s infinite;
+}
+@keyframes rotate {
+    0% {
+        transform: translate(-50%,-50%) rotate(0deg);
+    }
+    100%{
+        transform: translate(-50%,-50%) rotate(360deg);
+    }
+}
+.neptune{
+    height: 10px;
+    width: 10px;
+    border-radius: 50%;
+    background-image:  url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTax5mJPEaJoagUwXN8lRVCvmHsoB1QQrGi-zUVxMGWMw&s);
+    background-size: cover;
+
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.neptune-orbit{
+    animation: rotate 45s infinite;
+}
+@keyframes rotate {
+    0% {
+        transform: translate(-50%,-50%) rotate(0deg);
+    }
+    100%{
+        transform: translate(-50%,-50%) rotate(360deg);
+    }
+}

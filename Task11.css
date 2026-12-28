@@ -2,7 +2,8 @@
     height: 400px;
     width: 400px;
     border-radius: 50%;
-    background-color: yellow;
+    border: 4px solid rgb(231, 151, 2);
+    background: linear-gradient( yellow, orange);
 }
  
 .left-eye{
@@ -14,10 +15,8 @@
     border: none;
     background-color:white;
     position: relative;
-   
 
 }
-
 
 
 .right-eye{
@@ -28,11 +27,7 @@
     border-radius: 50%;
     background-color:white;
     position: relative;
-    animation: move6 2s infinite ease-in-out
-}
-@keyframes move6 {
-    0% , 100% { transform: scaley(0.2) }
-        50% {transform: scaley(1) }
+   
 }
 
 .eyebrow-left{
@@ -71,7 +66,8 @@
     top: -60px;
     left: 85px;
     border-radius: 50%;
-    background-color: rgb(34, 178, 255);
+    border: 3px solid rgb(15, 1, 69);
+    background: radial-gradient(rgb(186, 186, 223), darkblue);
     position: relative;
     animation: move 2s infinite;
 } 
@@ -81,19 +77,20 @@
     }
 
 .right-pupil{
-    height: 20px;
-    width: 20px;
-    top: -77px;
+    height: 22px;
+    width: 22px;
+    top: -86px;
     left: 255px;
     border-radius: 50%;
-    background-color:  rgb(34, 178, 255);
+    border: 3px solid rgb(15, 1, 69);
+    background:radial-gradient(rgb(186, 186, 223), darkblue);
     position: relative;
     animation: move2 2s infinite;
 
 }
 @keyframes move2 {
     0% , 100% { transform: translateX(6px) }
-        50% {transform: translateX(48px)
+        50% {transform: translateX(40px)
     }
 }
 .mouth{
@@ -102,7 +99,8 @@
     top: -6px;
     left: 178px;
     border-radius: 50%;
-    background-color: rgb(128, 12, 64);
+   border:3px solid rgb(255, 77, 106);
+    background:linear-gradient( rgb(224, 82, 106),pink);
     position: relative;
     animation: move3 2s infinite ease-in-out
 }
