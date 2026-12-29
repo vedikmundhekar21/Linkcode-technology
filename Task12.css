@@ -16,9 +16,11 @@ body {
 .sun{
     height: 75px;
     width: 75px;
-    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGzRKo980nx82aeZVdvbQ_g28QHJM0YlzVp5_6weGsNQ&s=10);
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-HbiXDB7PbOnjbhFPUTJVoCWvortVVwyv7uCU-_kQzA&s=10);
     background-size: cover;
+    background-position: center;
     border-radius: 50%;
+    box-shadow: 3px 3px 3px yellow;
 
     position: absolute;
     top: 50%;
