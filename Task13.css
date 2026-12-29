@@ -1,0 +1,36 @@
+body {
+    background-color: white;
+    margin: 0;
+}
+
+h1 {
+    color: green;
+}
+
+nav {
+    height: 70px;
+    width: 100%;
+    background-color: rgb(133, 216, 133);
+    border: 2px solid darkgreen;
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.buttons {
+    position: absolute;
+    right: 30px;
+    top: 15px;
+}
+
+button {
+    background-color: rgb(50, 168, 72);
+    color: black;
+    border: none;
+    padding: 12px 25px;
+    margin-left: 10px;
+    border-radius: 25px;
+    font-size: 15px;
+}

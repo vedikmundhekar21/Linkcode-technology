@@ -1,0 +1,76 @@
+body {
+    margin: 0;
+    padding: 30px;
+    background: linear-gradient(120deg, #bdc072, #3863a3);
+    font-family: Arial;
+}
+
+h1 {
+    text-align: center;
+    color: #064e38;
+    font-size: 35px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.card {
+    background-color: #e8f5e9;
+    padding: 20px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.card h3 {
+    color: #cf3030;
+    margin: 0;
+}
+
+.card p {
+    font-size: 12px;
+    color: #4e4848;
+}
+
+
+.shadow:hover {
+    box-shadow: 5px 8px 15px rgb(139, 97, 97);
+}
+
+
+.move:hover {
+    transform: translateY(-10px);
+}
+
+
+.rotate:hover {
+    transform: rotate(3deg);
+}
+
+
+.shrink:hover {
+    transform: scale(0.9);
+}
+
+
+.grow:hover {
+    transform: scale(1.1);
+}
+
+
+.pulse:hover {
+    animation: pulse 0.5s infinite alternate;
+}
+
+@keyframes pulse {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.08);
+    }
+}
