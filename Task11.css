@@ -67,7 +67,7 @@
     left: 85px;
     border-radius: 50%;
     border: 3px solid rgb(15, 1, 69);
-    background: radial-gradient(rgb(186, 186, 223), darkblue);
+    background: radial-gradient(rgb(90, 194, 180), darkblue);
     position: relative;
     animation: move 2s infinite;
 } 
@@ -83,7 +83,7 @@
     left: 255px;
     border-radius: 50%;
     border: 3px solid rgb(15, 1, 69);
-    background:radial-gradient(rgb(186, 186, 223), darkblue);
+    background:radial-gradient(rgb(90, 194, 180), darkblue);
     position: relative;
     animation: move2 2s infinite;
 
