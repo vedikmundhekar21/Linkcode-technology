@@ -1,0 +1,222 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: bisque;
+}
+h1{
+    margin-left: 15px;
+    color: black;
+}
+nav{
+    height: 70px;
+    width: 100%;
+    background-color: blueviolet;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+    border-radius: 10px;
+}
+.link{
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    align-items: center;
+margin-right: 15px;
+}
+.box2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.gri{
+    margin-left: 2px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr;
+    gap: 5px;
+}
+.box3{
+    display: flex;
+     flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(153, 219, 221);
+    gap: 3px;
+     box-sizing: border-box;
+}
+.box4{
+    display: flex;
+     flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(177, 112, 183);
+     gap: 3px;
+     box-sizing: border-box;
+}
+.box5{
+    display: flex;
+     flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(95, 160, 131);
+     gap: 3px;
+      box-sizing: border-box;
+}
+footer{
+     height: 70px;
+    width: 100%;
+    background-color: blueviolet;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+    border-radius: 10px;
+    position: relative;
+    top: 150px;
+}
+@media (min-width:360px) and (max-width:750px){
+ nav{
+    height: 60px;
+    width: 100%;
+    background-color: blueviolet;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+    border-radius: 10px;
+}
+.link{
+    display: flex;
+    justify-content: space-around;
+    gap: 8px;
+    align-items: center;
+margin-right: 5px;
+}
+.box2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.gri{
+    margin-left: 2px;
+    display: grid;
+    grid-template-columns: 1fr ;
+    grid-template-rows: 1fr 1fr 1fr ;
+    gap: 5px;
+}
+.box3{
+    display: flex;
+     flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(153, 219, 221);
+    gap: 3px;
+     box-sizing: border-box;
+}
+.box4{
+    display: flex;
+     flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(177, 112, 183);
+     gap: 3px;
+     box-sizing: border-box;
+}
+.box5{
+    display: flex;
+     flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(95, 160, 131);
+     gap: 3px;
+      box-sizing: border-box;
+}
+footer{
+     height: 60px;
+    width: 100%;
+    background-color: blueviolet;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+    border-radius: 10px;
+    position: relative;
+    top: 150px;
+}
+}
+@media (min-width:768px) and (max-width:1024px){
+ nav{
+    height: 60px;
+    width: 100%;
+    background-color: blueviolet;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+    border-radius: 10px;
+}
+.link{
+    display: flex;
+    justify-content: space-around;
+    gap: 8px;
+    align-items: center;
+margin-right: 5px;
+}
+.box2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.gri{
+    margin-left: 2px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr   ;
+    gap: 5px;
+}
+.box3{
+    display: flex;
+     flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(153, 219, 221);
+    gap: 3px;
+     box-sizing: border-box;
+}
+.box4{
+    display: flex;
+     flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(177, 112, 183);
+     gap: 3px;
+     box-sizing: border-box;
+}
+.box5{
+    display: flex;
+     flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(95, 160, 131);
+     gap: 3px;
+      box-sizing: border-box;
+}
+footer{
+     height: 60px;
+    width: 100%;
+    background-color: blueviolet;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+    border-radius: 10px;
+    position: relative;
+    top: 150px;
+}
+}
